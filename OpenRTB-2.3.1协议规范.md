@@ -79,10 +79,7 @@
  | linearity | integer | 否 | 广告展现样式 | 0: "未知"; 1："instream/linear"即线性贴片素材，包括前贴中贴后贴; 2:"overlay/nonlinear"即视频播放中的悬浮广告; 3："pause"即视频播放暂停中的悬浮广告; 4:"fullscreen"即视频全屏播放时的悬浮广告; | 
  | sequence | integer | 否 | 如果多个广告提供相同的报价请求，这个字段将允许传递给多个创意人员 |  | 
  | battr | integer[] | 否 | 阻止创意属性 | 参考官方文档2.3.1版本，5.3章节详细列表类型参数 | 
- | maxextended | integer | 否 | 最大扩展视频广告持续时间是否允许扩展。
-如果空白或0,扩展是不允许的。如果1,扩展
-允许的,而且没有时间限制。如果大于0,
-然后扩展的值代表的秒数 |  | 
+ | maxextended | integer | 否 | 最大扩展视频广告持续时间是否允许扩展。如果空白或0,扩展是不允许的。如果1,扩展允许的,而且没有时间限。如果大于0,然后扩展的值代表的秒数 |  | 
  | minbitrate | integer | 否 | 最低 bit 速度 |  | 
  | maxbitrate | integer | 否 | 最高 bit 速度 |  | 
  | boxingallowed | integer | 否，默认1 | 4:3的内容到一个16:9的窗口是否允许 | 0：否，1：是 | 
