@@ -157,10 +157,7 @@
  | id | 字符串 | 否 | 唯一标识内容的ID |  | 
  | episode | integer | 否 | 集数量(通常适用于视频内容) |  | 
  | title | 字符串 | 否 | 标题名称 |  | 
- | series | 字符串 | 否 | 内容系列 | Video Examples: “The Office” (television), “Star Wars” (movie),
-or “Arby ‘N’ The Chief” (made for web).
-Non-Video Example: “Ecocentric” (Time Magazine blog).
- | 
+ | series | 字符串 | 否 | 内容系列 | Video Examples: “The Office” (television), “Star Wars” (movie),or “Arby ‘N’ The Chief” (made for web).Non-Video Example: “Ecocentric” (Time Magazine blog). | 
  | season | 字符串 | 否 | 内容,通常视频内容 | e.g., “Season 3” | 
  | producer | 对象 | 否 | 发布者对象 |  | 
  | url | 字符串 | 否 | 内容的url |  | 
@@ -292,8 +289,7 @@ Non-Video Example: “Ecocentric” (Time Magazine blog).
  | id | String | 是 | deal id |  | 
  | bidfloor | float | 否，默认0 | deal 价格,单位是分/千次曝光,即CPM |  | 
  | bidfloorcur | String | 否，默认USD | 货币指定编码，ISO-4217 alpha codes |  | 
- | at | integer | 否 | 拍卖类型 | 1 = First Price, 2 = Second Price Plus, 3 = the
-value passed in bidfloor is the agreed upon deal price，其他竞价规则可自己定义 | 
+ | at | integer | 否 | 拍卖类型 | 1 = First Price, 2 = Second Price Plus, 3 = the value passed in bidfloor is the agreed upon deal price，其他竞价规则可自己定义 | 
  | wseat | string[] | 否 | 允许竞标的白名单 |  | 
  | wadomain | string[] | 否 | 允许投标这笔交易domains | 疏忽意味着没有广告限制 | 
  | ext | 对象 | 否 | 扩展站位对象 |  | 
