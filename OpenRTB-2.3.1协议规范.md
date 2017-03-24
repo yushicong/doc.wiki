@@ -347,6 +347,7 @@
 
 
  | 参数名 | 格式 | 宏替换 | 描述 | 说明 | 
+ | ------- | ---- | ---------- | ------------------ | ------------------- |
  | 参数名 | 字符串 | ${AUCTION_ID} | Bid Request ID | 即BidRequest.id | 
  | 参数名 | 字符串 | ${AUCTION_BID_ID} | Bid Response ID per request | 即BidResponse.bidid | 
  | 参数名 | 字符串 | ${AUCTION_IMP_ID} | Impression ID | 即BidRequest.imp.id | 
