@@ -344,3 +344,15 @@
 
 
 # 3.WINNOTICE竞标成功通知
+
+
+ | 参数名 | 格式 | 宏替换 | 描述 | 说明 | 
+ | 参数名 | 字符串 | ${AUCTION_ID} | Bid Request ID | 即BidRequest.id | 
+ | 参数名 | 字符串 | ${AUCTION_BID_ID} | Bid Response ID per request | 即BidResponse.bidid | 
+ | 参数名 | 字符串 | ${AUCTION_IMP_ID} | Impression ID | 即BidRequest.imp.id | 
+ | 参数名 | 字符串 | ${AUCTION_SEAT_ID} | 投标人的对于这个竞价集合的标识 | 即BidResponse.seatBid.seat | 
+ | 参数名 | 字符串 | ${AUCTION_AD_ID} | 广告id | 既BidResponse.bid.adid | 
+ | 参数名 | float | ${AUCTION_PRICE} | Settlement price，曝光的最终拍卖价，以及时间戳 |  | 
+ | 参数名 | 字符串 | ${AUCTION_CURRENCY} | 币种 | 使用 ISO-4217 国际标准货币代码 | 
+ | eg：若需要加密处理的格式规则 | 字符串 | ${AUCTION_PRICE:B64} | 指定B64加密算法格式 | 若使用加密需要和投标人协商 | 
+
