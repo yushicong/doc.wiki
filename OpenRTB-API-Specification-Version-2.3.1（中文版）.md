@@ -9,7 +9,7 @@ Date：2014年11月(修订2015年6月)
 简介：
 RTB Project项目，原名为the OpenRTB Consortium。组建于2010年，是为企业开发一个新的api协议规范，
 这是一个开放且服务于自动交易的数字媒体平台的广告解决方案
-关注最新动态和成果 ：[www.iab.net](www.iab.net)
+关注最新动态和成果 ：<a href="http://www.iab.net" title="www.iab.net">
 
 IAB(交流委员会成员)：
 委员会成员是由网络广告和广告交易平台等各公司的高层领导组成。
