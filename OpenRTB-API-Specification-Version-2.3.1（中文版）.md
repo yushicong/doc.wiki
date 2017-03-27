@@ -18,6 +18,11 @@ IAB(交流委员会成员)：
 使收入增长，并且在业界创建保护消费者的最佳实践方案
 
 IAB 的联系方式：
+Brendan Riordan-Butterworth
+IAB技术主管
+brendan@iab.net
+
+执照：
 
 
 ```
