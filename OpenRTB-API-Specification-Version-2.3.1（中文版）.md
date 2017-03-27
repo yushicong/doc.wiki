@@ -7,7 +7,7 @@ IAB 组织
     Date：2014年11月(修订2015年6月)
 
 简介：
-    RTB Project项目，原名为the OpenRTB Consortium。组建于2010年，是为企业开发一个新的api协议规范，
+    RTB Project，原名为the OpenRTB Consortium。组建于2010年，是为企业开发一个新的api协议规范，
     这是一个开放且服务于自动交易的数字媒体平台的广告解决方案
     关注最新动态和成果 ：https://www.iab.com/
 
