@@ -23,6 +23,7 @@ IAB 的联系方式：
     brendan@iab.net
 
 执照：
+    OpenRTB规范由OpenRTB 3.0下许可授权的，基于openrtb.info.其他授权可以在http://openrtb.info
 
 
 ```
