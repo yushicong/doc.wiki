@@ -28,14 +28,14 @@ IAB 的联系方式：
 
 ```
 
-* [Getting Started](#Getting Started)
-* [Integration Checklist](#Integration Checklist)
+* [Getting Started](#Getting_Started)
+* [Integration Checklist](#Integration_Checklist)
 * [1.Introduction](#1.Introduction)
-* [2.OpenRTB Basics](#2.OpenRTB Basics)
-* [3.Bid Request Specification](#3.Bid Request Specification)
-* [4.Bid Response Specification](#4.Bid Response Specification)
-* [5.Enumerated Lists Specification](#5.Enumerated Lists Specification)
-* [6.Bid Request/Response Samples](#6.Bid Request/Response Samples)
-* [7.Implementation Notes](#7.Implementation Notes)
+* [2.OpenRTB Basics](#2.OpenRTB_Basics)
+* [3.Bid Request Specification](#3.Bid_Request_Specification)
+* [4.Bid Response Specification](#4.Bid_Response_Specification)
+* [5.Enumerated Lists Specification](#5.Enumerated_Lists_Specification)
+* [6.Bid Request/Response Samples](#6.Bid_Request/Response_Samples)
+* [7.Implementation Notes](#7.Implementation_Notes)
 
 
