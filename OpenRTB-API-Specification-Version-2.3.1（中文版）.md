@@ -18,6 +18,17 @@ This document is the culmination of those efforts and can be found at: www.iab.n
     这是一个开放且服务于自动交易的数字媒体平台的广告解决方案
     关注最新动态和成果 ：https://www.iab.com/
 
+About the IAB’s Networks & Exchanges Committee
+The IAB Networks & Exchanges Committee is comprised of senior leaders of ad networks and ad
+exchanges member companies. 
+The committee is dedicated to furthering the interests of digital ecosystem in today's 
+complex ad marketplace. 
+Committee objectives are to foster the highest standards of professionalism and accountability 
+in relationships with publishers, advertisers, intermediaries, and the agency community, 
+to develop programs that enable revenue growth, and to create best practices that protect 
+consumers and the industry.The RTB Project is a working group within the IAB Advertising 
+Technology Council.
+
 IAB(交流委员会成员)：
     委员会成员是由网络广告和广告交易平台等各公司的高层领导组成。
     委员会致力于在当前复杂的广告市场，促进发展网络程序化广告售卖。
