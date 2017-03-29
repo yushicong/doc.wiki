@@ -6,6 +6,13 @@ IAB 组织
     version：OpenRTB API Specification Version 2.3.1
     Date：2014年11月(修订2015年6月)
 
+Introduction
+The RTB Project, formerly known as the OpenRTB Consortium, assembled in November 2010 to 
+develop a new API specification for companies interested in an open protocol for the
+automated trading of digital media across a broader range of platforms, devices, and 
+advertising solutions. 
+This document is the culmination of those efforts and can be found at: www.iab.net
+
 简介：
     RTB Project，原名为the OpenRTB Consortium。组建于2010年，是为企业开发一个新的api协议规范
     这是一个开放且服务于自动交易的数字媒体平台的广告解决方案
