@@ -26,5 +26,16 @@ IAB 的联系方式：
     OpenRTB规范由OpenRTB 3.0下许可授权的，基于openrtb.info.其他授权可以在
     http://openrtb.info 查找
 
-
 ```
+
+* [Getting Started](#Getting Started)
+* [Integration Checklist](#Integration Checklist)
+* [1.Introduction](#1.Introduction)
+* [2.OpenRTB Basics](#2.OpenRTB Basics)
+* [3.Bid Request Specification](#3.Bid Request Specification)
+* [4.Bid Response Specification](#4.Bid Response Specification)
+* [5.Enumerated Lists Specification](#5.Enumerated Lists Specification)
+* [6.Bid Request/Response Samples](#6.Bid Request/Response Samples)
+* [7.Implementation Notes](#7.Implementation Notes)
+
+
