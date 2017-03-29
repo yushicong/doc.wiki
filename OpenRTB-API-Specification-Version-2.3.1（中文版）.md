@@ -37,5 +37,5 @@ IAB 的联系方式：
 * [5.Enumerated Lists Specification](#5.Enumerated_Lists_Specification)
 * [6.Bid Request/Response Samples](#6.Bid_Request/Response_Samples)
 * [7.Implementation Notes](#7.Implementation_Notes)
-
-
+* [Additional Information](#Additional_Information)
+* [Specification Change Log](#Specification_Change_Log)
