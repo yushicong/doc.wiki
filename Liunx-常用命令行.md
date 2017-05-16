@@ -51,7 +51,7 @@ wget 10.100.14.47:8000/laiwan-backend.tar.gz
 
 
 ```
-curl -v -H "Content-Type: application/json" -X POST  --data ' '  http://bid-163.mtty.com/nexbid
+curl -v -H "Content-Type: application/json" -X POST  --data ' '  http://www.baidu.com
 
 traceroute -T -p 80 bid-163.mtty.com 
 
