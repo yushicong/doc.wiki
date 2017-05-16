@@ -29,6 +29,47 @@ grep -C 5 可以显示匹配内容以及前后面的5行内容
 tail -100f xxx.log  |grep "928F372012EC49AA93F7E4D36BEB87DF"
 
 
+```
+
+-- 传输
 
 ```
 
+scp root@10.165.120.10:/opt/file_temp/doc.html ./
+
+在目录下开启http服务
+python -m SimpleHTTPServer
+
+通过wget获取
+wget 10.100.14.47:8000/laiwan-backend.tar.gz
+
+
+```
+
+
+-- 网络
+
+
+```
+curl -v -H "Content-Type: application/json" -X POST  --data ' '  http://bid-163.mtty.com/nexbid
+
+traceroute -T -p 80 bid-163.mtty.com 
+
+```
+
+
+--空间操作
+
+```
+
+#查询磁盘空间
+df -lh
+
+#查询目录下主目录的大小
+du -sh *
+
+#查询目录下主+子目录的大小
+du -lh
+
+
+```
